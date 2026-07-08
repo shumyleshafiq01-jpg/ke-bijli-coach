@@ -1,0 +1,116 @@
+{
+  "brand": {
+    "name": "KE Bijli Coach",
+    "tagline": "Bijli bachao. Bill samjho. 200 unit ke neeche raho."
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "appliances": "Saman",
+    "scheduler": "Schedule",
+    "bill": "Bill",
+    "settings": "Settings",
+    "admin": "Admin",
+    "signIn": "Sign in",
+    "signOut": "Sign out"
+  },
+  "landing": {
+    "heroTitle": "Aap ke ghar ki bijli coach",
+    "heroSubtitle": "Koi watts ka hisaab nahi. Bas batayein kya chalata hai — hum 200 unit ke neeche rehne aur KE bill ka andaza lagaane mein madad karte hain.",
+    "ctaStart": "Shuru karein",
+    "ctaSignIn": "Sign in",
+    "feature1Title": "Saman set karein",
+    "feature1Desc": "Tasveer se chunein ya tag scan karein. Hisaab hum karte hain.",
+    "feature2Title": "Smart schedule",
+    "feature2Desc": "Fridge on, AC kam — rozana plan aap ke unit target ke liye.",
+    "feature3Title": "Bill tracker",
+    "feature3Desc": "Pichla bill upload karein, meter reading daalein — track par hain ya nahi.",
+    "pricingTitle": "Seedha pricing",
+    "priceMonthly": "Rs 50/mah — poori app",
+    "priceBill": "Rs 50 — local bill parse",
+    "priceAi": "Rs 100 — AI scan (3 tries)",
+    "priceConcierge": "Rs 299 — hum sab set kar dete hain"
+  },
+  "auth": {
+    "title": "Apne account mein sign in karein",
+    "google": "Google se continue",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "sendCode": "Login code bhejein",
+    "verifyCode": "Code verify karein",
+    "codeLabel": "6 huroof ka code",
+    "checkEmail": "Email mein login code check karein."
+  },
+  "home": {
+    "title": "Aap ke ghar",
+    "create": "Ghar add karein",
+    "name": "Ghar ka naam",
+    "namePlaceholder": "maslan Gulshan flat",
+    "address": "Pata (optional)",
+    "addressPlaceholder": "Ilaaqa, Karachi",
+    "load": "Sanctioned load (kW)",
+    "target": "Mahana unit target",
+    "target200": "200 se kam (protected)",
+    "target300": "300 se kam",
+    "target500": "500 se kam",
+    "targetCustom": "Apni marzi / koi limit nahi",
+    "empty": "Abhi koi ghar nahi. Pehla ghar add karein."
+  },
+  "appliances": {
+    "title": "Bijli ke saman",
+    "add": "Saman add karein",
+    "category": "Qisam",
+    "watts": "Bijli ki rakam",
+    "hours": "Roz kitne ghante",
+    "scan": "Tag scan karein",
+    "manual": "Khud likhein",
+    "aiScan": "AI scan (paid)",
+    "catalog": "List se chunein",
+    "essential": "Hamesha on (jaise fridge)",
+    "totalDaily": "Andaza rozana units",
+    "empty": "Abhi koi saman add nahi hua."
+  },
+  "scheduler": {
+    "title": "Aap ka schedule",
+    "generate": "Schedule banayein",
+    "dailyUnits": "Rozana units",
+    "monthlyUnits": "Mahana andaza",
+    "statusOk": "{target} units ke liye theek",
+    "statusOver": "Budget se zyada — neeche tips dekhein",
+    "tipReduce": "{appliance} roz {hours} ghante kam chalayein",
+    "tipCap": "{appliance} roz zyada se zyada {minutes} minute",
+    "tipAc": "AC roz {hours} ghante kam chalayein"
+  },
+  "bill": {
+    "title": "Bill tracker",
+    "upload": "Pichle bill ki photo upload karein",
+    "parseLocal": "Bill parhein (Rs 50)",
+    "meterLabel": "Aaj ki meter reading",
+    "meterPlaceholder": "Sirf numbers",
+    "billingPeriod": "Billing period",
+    "unitsUsed": "Ab tak units",
+    "dailyAvg": "Rozana average",
+    "projected": "Is cycle ka andaza",
+    "warningProtected": "Protected status khatam ho sakti hai!",
+    "saveTip": "Rozana {units} units se kam rakhein"
+  },
+  "paywall": {
+    "subscription": "Rs {amount}/mah subscribe karein",
+    "billParse": "Bill parse ke liye Rs {amount} pay karein",
+    "aiScan": "AI scan pack — Rs {amount}",
+    "concierge": "Madad chahiye? Rs {amount} — AI poora ghar set karega",
+    "conciergeDesc": "Chatbot + OCR + full setup. Jinhe app mushkil lagti hai."
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Agay",
+    "back": "Peeche",
+    "loading": "Load ho raha hai…",
+    "units": "units",
+    "hours": "ghante",
+    "minutes": "minute",
+    "perDay": "roz",
+    "rs": "Rs"
+  }
+}

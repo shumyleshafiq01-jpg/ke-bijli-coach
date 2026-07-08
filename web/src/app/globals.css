@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #070b14;
+  --ink-card: #0f1629;
+  --electric: #0070f3;
+  --amber: #fbbf24;
+  --foreground: #e2e8f0;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-card: var(--ink-card);
+  --color-electric: var(--electric);
+  --color-amber: var(--amber);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+}
+
+body {
+  background: var(--ink);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.bg-grid {
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(rgba(0, 112, 243, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 112, 243, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+[dir="rtl"] {
+  font-family: "Noto Nastaliq Urdu", var(--font-geist-sans), serif;
+}

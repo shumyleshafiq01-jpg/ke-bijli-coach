@@ -1,0 +1,116 @@
+{
+  "brand": {
+    "name": "KE Bijli Coach",
+    "tagline": "Save electricity. Understand your bill. Stay under 200 units."
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "appliances": "Appliances",
+    "scheduler": "Schedule",
+    "bill": "Bill Tracker",
+    "settings": "Settings",
+    "admin": "Admin",
+    "signIn": "Sign in",
+    "signOut": "Sign out"
+  },
+  "landing": {
+    "heroTitle": "Your home electricity coach",
+    "heroSubtitle": "No watts math. No jargon. Just tell us what you use — we help you stay under 200 units and predict your KE bill.",
+    "ctaStart": "Start free",
+    "ctaSignIn": "Sign in",
+    "feature1Title": "Appliance setup",
+    "feature1Desc": "Pick from pictures or scan the tag. We calculate everything.",
+    "feature2Title": "Smart schedule",
+    "feature2Desc": "Fridge on, AC hours down — a daily plan to hit your unit target.",
+    "feature3Title": "Bill tracker",
+    "feature3Desc": "Upload last bill, enter meter reading — see if you're on track.",
+    "pricingTitle": "Simple pricing",
+    "priceMonthly": "Rs 50/month — full app",
+    "priceBill": "Rs 50 — local bill parse",
+    "priceAi": "Rs 100 — AI scan (3 tries)",
+    "priceConcierge": "Rs 299 — we set up everything for you"
+  },
+  "auth": {
+    "title": "Sign in to your account",
+    "google": "Continue with Google",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "sendCode": "Send login code",
+    "verifyCode": "Verify code",
+    "codeLabel": "6-digit code",
+    "checkEmail": "Check your email for the login code."
+  },
+  "home": {
+    "title": "Your homes",
+    "create": "Add home",
+    "name": "Home name",
+    "namePlaceholder": "e.g. Gulshan flat",
+    "address": "Address (optional)",
+    "addressPlaceholder": "Area, Karachi",
+    "load": "Sanctioned load (kW)",
+    "target": "Unit target per month",
+    "target200": "Under 200 (protected)",
+    "target300": "Under 300",
+    "target500": "Under 500",
+    "targetCustom": "Custom / no limit",
+    "empty": "No home yet. Add your first home to begin."
+  },
+  "appliances": {
+    "title": "Appliances",
+    "add": "Add appliance",
+    "category": "Category",
+    "watts": "Power use",
+    "hours": "Hours per day",
+    "scan": "Scan tag",
+    "manual": "Enter manually",
+    "aiScan": "AI scan (paid)",
+    "catalog": "Pick from list",
+    "essential": "Always on (e.g. fridge)",
+    "totalDaily": "Estimated daily units",
+    "empty": "No appliances added yet."
+  },
+  "scheduler": {
+    "title": "Your schedule",
+    "generate": "Generate schedule",
+    "dailyUnits": "Daily units",
+    "monthlyUnits": "Monthly estimate",
+    "statusOk": "On track for {target} units",
+    "statusOver": "Over budget — follow tips below",
+    "tipReduce": "Reduce {appliance} by {hours} hours/day",
+    "tipCap": "Use {appliance} max {minutes} min/day",
+    "tipAc": "Run AC {hours} hours less per day"
+  },
+  "bill": {
+    "title": "Bill tracker",
+    "upload": "Upload last bill photo",
+    "parseLocal": "Parse bill (Rs 50)",
+    "meterLabel": "Today's meter reading",
+    "meterPlaceholder": "Numbers only",
+    "billingPeriod": "Billing period",
+    "unitsUsed": "Units used so far",
+    "dailyAvg": "Daily average",
+    "projected": "Projected this cycle",
+    "warningProtected": "You may lose protected status!",
+    "saveTip": "Keep daily use under {units} units"
+  },
+  "paywall": {
+    "subscription": "Subscribe for Rs {amount}/month",
+    "billParse": "Pay Rs {amount} to parse this bill",
+    "aiScan": "Buy AI scan pack — Rs {amount}",
+    "concierge": "Need help? Rs {amount} — AI sets up your whole home",
+    "conciergeDesc": "Chatbot + OCR + full setup. For users who find the app difficult."
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Next",
+    "back": "Back",
+    "loading": "Loading…",
+    "units": "units",
+    "hours": "hours",
+    "minutes": "minutes",
+    "perDay": "per day",
+    "rs": "Rs"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "brand": {
+    "name": "KE Bijli Coach",
+    "tagline": "بجلی بچائیں۔ بل سمجھیں۔ 200 یونٹ سے نیچے رہیں۔"
+  },
+  "nav": {
+    "home": "ہوم",
+    "dashboard": "ڈیش بورڈ",
+    "appliances": "سامان",
+    "scheduler": "شیڈول",
+    "bill": "بل",
+    "settings": "ترتیبات",
+    "admin": "ایڈمن",
+    "signIn": "سائن ان",
+    "signOut": "سائن آؤٹ"
+  },
+  "landing": {
+    "heroTitle": "آپ کے گھر کی بجلی کوچ",
+    "heroSubtitle": "واٹس کا حساب نہیں۔ بس بتائیں کیا چلاتے ہیں — ہم 200 یونٹ سے نیچے رہنے اور KE بل کا اندازہ لگانے میں مدد کرتے ہیں۔",
+    "ctaStart": "شروع کریں",
+    "ctaSignIn": "سائن ان",
+    "feature1Title": "سامان سیٹ کریں",
+    "feature1Desc": "تصویر سے چنیں یا ٹیگ اسکین کریں۔ حساب ہم کرتے ہیں۔",
+    "feature2Title": "سمارٹ شیڈول",
+    "feature2Desc": "فریج آن، AC کم — روزانہ منصوبہ آپ کے یونٹ ہدف کے لیے۔",
+    "feature3Title": "بل ٹریکر",
+    "feature3Desc": "پچھلا بل اپ لوڈ کریں، میٹر ریڈنگ ڈالیں — ٹrack پر ہیں یا نہیں۔",
+    "pricingTitle": "سادہ قیمتیں",
+    "priceMonthly": "Rs 50/ماہ — پوری ایپ",
+    "priceBill": "Rs 50 — لوکل بل پڑھنا",
+    "priceAi": "Rs 100 — AI اسکین (3 کوشش)",
+    "priceConcierge": "Rs 299 — ہم سب سیٹ کر دیتے ہیں"
+  },
+  "auth": {
+    "title": "اپنے اکاؤنٹ میں سائن ان کریں",
+    "google": "Google سے جاری رکھیں",
+    "emailLabel": "ای میل",
+    "emailPlaceholder": "you@example.com",
+    "sendCode": "لاگ ان کوڈ بھیجیں",
+    "verifyCode": "کوڈ تصدیق کریں",
+    "codeLabel": "6 ہندسوں کا کوڈ",
+    "checkEmail": "ای میل میں لاگ ان کوڈ چیک کریں۔"
+  },
+  "home": {
+    "title": "آپ کے گھر",
+    "create": "گھر شامل کریں",
+    "name": "گھر کا نام",
+    "namePlaceholder": "مثلاً گلشن فلیٹ",
+    "address": "پتہ (اختیاری)",
+    "addressPlaceholder": "علاقہ، کراچی",
+    "load": "منظور شدہ لوڈ (kW)",
+    "target": "ماہانہ یونٹ ہدف",
+    "target200": "200 سے کم (محفوظ)",
+    "target300": "300 سے کم",
+    "target500": "500 سے کم",
+    "targetCustom": "اپنی مرضی / کوئی حد نہیں",
+    "empty": "ابھی کوئی گھر نہیں۔ پہلا گھر شامل کریں۔"
+  },
+  "appliances": {
+    "title": "بجلی کے سامان",
+    "add": "سامان شامل کریں",
+    "category": "قسم",
+    "watts": "بجلی کی مقدار",
+    "hours": "روز کتنے گھنٹے",
+    "scan": "ٹیگ اسکین کریں",
+    "manual": "خود لکھیں",
+    "aiScan": "AI اسکین (ادا شدہ)",
+    "catalog": "فہرست سے چنیں",
+    "essential": "ہمیشہ آن (جیسے فریج)",
+    "totalDaily": "اندازہ روزانہ یونٹ",
+    "empty": "ابھی کوئی سامان شامل نہیں ہوا۔"
+  },
+  "scheduler": {
+    "title": "آپ کا شیڈول",
+    "generate": "شیڈول بنائیں",
+    "dailyUnits": "روزانہ یونٹ",
+    "monthlyUnits": "ماہانہ اندازہ",
+    "statusOk": "{target} یونٹ کے لیے ٹھیک",
+    "statusOver": "بجٹ سے زیادہ — نیچے تجاویز دیکھیں",
+    "tipReduce": "{appliance} روز {hours} گھنٹے کم چلائیں",
+    "tipCap": "{appliance} روز زیادہ سے زیادہ {minutes} منٹ",
+    "tipAc": "AC روز {hours} گھنٹے کم چلائیں"
+  },
+  "bill": {
+    "title": "بل ٹریکر",
+    "upload": "پچھلے بل کی تصویر اپ لوڈ کریں",
+    "parseLocal": "بل پڑھیں (Rs 50)",
+    "meterLabel": "آج کی میٹر ریڈنگ",
+    "meterPlaceholder": "صرف نمبر",
+    "billingPeriod": "بلنگ مدت",
+    "unitsUsed": "اب تک یونٹ",
+    "dailyAvg": "روزانہ اوسط",
+    "projected": "اس سائیکل کا اندازہ",
+    "warningProtected": "محفوظ حیثیت ختم ہو سکتی ہے!",
+    "saveTip": "روزانہ {units} یونٹ سے کم رکھیں"
+  },
+  "paywall": {
+    "subscription": "Rs {amount}/ماہ سبسکرائب کریں",
+    "billParse": "بل پڑھنے کے لیے Rs {amount} ادا کریں",
+    "aiScan": "AI اسکین پیک — Rs {amount}",
+    "concierge": "مدد چاہیے؟ Rs {amount} — AI پورا گھر سیٹ کرے گا",
+    "conciergeDesc": "چیٹ بوٹ + OCR + مکمل سیٹ اپ۔ جنہیں ایپ مشکل لگتی ہے۔"
+  },
+  "common": {
+    "save": "محفوظ",
+    "cancel": "منسوخ",
+    "next": "آگے",
+    "back": "پیچھے",
+    "loading": "لوڈ ہو رہا ہے…",
+    "units": "یونٹ",
+    "hours": "گھنٹے",
+    "minutes": "منٹ",
+    "perDay": "روز",
+    "rs": "Rs"
+  }
+}
